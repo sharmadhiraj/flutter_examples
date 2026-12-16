@@ -93,6 +93,10 @@ test/                  model tests and a 320 dp, large text smoke test for every
 
 To add an example: create `features/<area>/<name>_screen.dart`, then add an `Example` entry to `lib/data/examples.dart`.
 
+## History
+
+The first examples date from 2018 and the collection has followed each Flutter and Dart release since. See the [changelog](CHANGELOG.md).
+
 ## Data sources
 
 The network examples call free, keyless APIs: [JSONPlaceholder](https://jsonplaceholder.typicode.com), [Random User](https://randomuser.me), [Open-Meteo](https://open-meteo.com) and [Picsum](https://picsum.photos).
