@@ -14,6 +14,7 @@
 - Needs stable Flutter with Dart 3.13 or newer. UI imports `package:material_ui/material_ui.dart`.
 - Dependencies: http, geolocator, shared_preferences, url_launcher, webview_flutter, material_ui.
 - Network examples use keyless APIs: JSONPlaceholder, Random User, Open-Meteo, Picsum.
+- First commit 2018-06-14, updated through 2026 for each new Flutter and Dart release (see CHANGELOG).
 - Licence: MIT.
 
 ## Install and run
@@ -46,6 +47,7 @@ Example(
 
 ## Links
 
+- [CHANGELOG](https://github.com/sharmadhiraj/flutter_examples/blob/master/CHANGELOG.md)
 - [README](https://github.com/sharmadhiraj/flutter_examples/blob/master/README.md)
 - [Live demo](https://sharmadhiraj.github.io/flutter_examples/)
 - [Source](https://github.com/sharmadhiraj/flutter_examples)
