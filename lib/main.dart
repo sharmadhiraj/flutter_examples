@@ -1,7 +1,6 @@
+import 'package:flutter_examples/features/home/examples_app.dart';
 import 'package:material_ui/material_ui.dart';
 
-import 'home.dart';
-
 void main() {
-  runApp(const MaterialApp(home: HomeScreen()));
+  runApp(const ExamplesApp());
 }
