@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 void navigate(BuildContext context, Widget widget, {bool finish = false}) {
   if (finish) {

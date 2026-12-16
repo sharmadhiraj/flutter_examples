@@ -1,5 +1,10 @@
+analyzer:
+  exclude:
+    - build/**
+    - android/**
+    - ios/**
+    - web/**
 include: package:flutter_lints/flutter.yaml
-
 linter:
   rules:
     - always_put_required_named_parameters_first
@@ -16,7 +21,6 @@ linter:
     - prefer_int_literals
     - avoid_relative_lib_imports
     - unnecessary_breaks
-    - unnecessary_await_in_return
     - use_decorated_box
     - no_literal_bool_comparisons
     - use_colored_box
@@ -34,7 +38,6 @@ linter:
     - unnecessary_null_aware_operator_on_extension_on_nullable
     - prefer_constructors_over_static_methods
     - avoid_bool_literals_in_conditional_expressions
-    - use_if_null_to_convert_nulls_to_bools
     - use_named_constants
     - noop_primitive_operations
     - unnecessary_null_checks
@@ -48,33 +51,7 @@ linter:
     - use_string_buffers
     - avoid_single_cascade_in_expression_statements
     - unnecessary_const
+    #    - avoid_dynamic_calls
     - prefer_const_constructors
-
-#    - always_declare_return_types
-#    - require_trailing_commas
-#    - avoid_unnecessary_containers
-#    - avoid_print
-#    - use_key_in_widget_constructors
-#    - unnecessary_getters_setters
-#    - always_put_control_body_on_new_line
-#    - avoid_field_initializers_in_const_classes
-#    - matching_super_parameters
-#    - leading_newlines_in_multiline_strings
-#    - unnecessary_underscores
-#    - use_to_and_as_if_applicable
-#    - no_runtimeType_toString
-#    - only_throw_errors
-#    - prefer_void_to_null
-#    - use_null_aware_elements
-#    - prefer_mixin
-#    - prefer_null_aware_method_calls
-#    - throw_in_finally
-#    - use_truncating_division
-
-#    - unawaited_futures
-#    - sort_pub_dependencies
-#    - prefer_final_parameters
-#    - avoid_dynamic_calls
-#    - close_sinks
-#    - flutter_style_todos
-#    - avoid_positional_boolean_parameters
+    - require_trailing_commas
+    - prefer_const_constructors_in_immutables
