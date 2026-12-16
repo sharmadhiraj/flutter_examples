@@ -1,6 +1,6 @@
 # Flutter Examples
 
-> 26 small, self-contained Flutter examples (one screen each) for common tasks such as network calls, JSON parsing, dialogs, app bars, WebView, location and Shared Preferences, running on Android, iOS and web.
+> Small, self-contained Flutter examples (one screen each) for common tasks such as network calls, JSON parsing, dialogs, app bars, WebView, location and Shared Preferences, running on Android, iOS and web.
 
 ## When to use
 
@@ -9,7 +9,7 @@
 
 ## Facts
 
-- 26 examples in 6 groups: Network and JSON (6), App bars and theming (5), Dialogs and feedback (4), Navigation (4), Layout (3), WebView, location and storage (4).
+- Examples in 6 groups: Network and JSON, App bars and theming, Dialogs and feedback, Navigation, Layout, WebView, location and storage.
 - Platforms: Android, iOS, web. The two WebView examples show an "Open In Browser" button on web.
 - Needs stable Flutter with Dart 3.13 or newer. UI imports `package:material_ui/material_ui.dart`.
 - Dependencies: http, geolocator, shared_preferences, url_launcher, webview_flutter, material_ui.

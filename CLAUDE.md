@@ -1,6 +1,6 @@
 # Flutter Examples
 
-Open source Flutter sample app: 26 one-screen examples for Android, iOS and web, live at https://sharmadhiraj.github.io/flutter_examples/.
+Open source Flutter sample app: one-screen examples for Android, iOS and web, live at https://sharmadhiraj.github.io/flutter_examples/.
 
 ## Commands
 
@@ -11,7 +11,7 @@ Open source Flutter sample app: 26 one-screen examples for Android, iOS and web,
 ## Layout
 
 - `lib/main.dart` only runs the app. `lib/data/` holds the example list (`examples.dart`), API paths and calls, the Shared Preferences store. `lib/models/` plain models. `lib/features/<area>/` one screen per example. `lib/widgets/` shared widgets.
-- Add an example: a `*_screen.dart` in its area, then an entry in `lib/data/examples.dart`, a row in the README table, the counts in `llms.txt` (then `cp llms.txt web/llms.txt`) and `web/index.html`.
+- Add an example: a `*_screen.dart` in its area, then an entry in `lib/data/examples.dart`, a row in the README table, `llms.txt` if it changes a group (then `cp llms.txt web/llms.txt`).
 
 ## Rules
 
