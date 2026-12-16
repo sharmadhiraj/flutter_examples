@@ -1,49 +1,106 @@
-[Network Call Example - Demonstrating a simple network call with progress, error handling, retry, and reload](https://github.com/sharmadhiraj/flutter_examples/blob/master/lib/screens/network_example.dart)
+# Flutter Examples
 
-[Dialog Example - Illustrating a custom dialog triggered by button click](https://github.com/sharmadhiraj/flutter_examples/blob/master/lib/screens/dialog.dart)
+Small, copy-paste Flutter examples for common tasks: network calls, JSON parsing, dialogs, app bars, WebView, location and more. One screen per example, running on Android, iOS and web.
 
-[Weather Example - Parsing custom JSON data for weather information](https://github.com/sharmadhiraj/flutter_examples/blob/master/lib/screens/weather.dart)
+**Live demo: https://sharmadhiraj.github.io/flutter_examples/**
 
-[Alert Dialog Example - Displaying an alert dialog upon button press](https://github.com/sharmadhiraj/flutter_examples/blob/master/lib/screens/alert_dialog.dart)
+## Examples
 
-[Network Call On Button Click - Performing a network request upon button click](https://github.com/sharmadhiraj/flutter_examples/blob/master/lib/screens/posts.dart)
+### Network and JSON
 
-[DropDown Button - Implementing a dropdown menu on the AppBar](https://github.com/sharmadhiraj/flutter_examples/blob/master/lib/screens/dropdown_button_navigation.dart)
+| Example | What it shows | Source |
+|---|---|---|
+| Network Call Example | Network call with progress, error, retry and reload | [`lib/features/network/network_example_screen.dart`](lib/features/network/network_example_screen.dart) |
+| Network Call On Button Click | Start a network request when a button is pressed | [`lib/features/network/post_on_button_click_screen.dart`](lib/features/network/post_on_button_click_screen.dart) |
+| Pull To Refresh | Refresh a screen by pulling the list down | [`lib/features/network/pull_to_refresh_screen.dart`](lib/features/network/pull_to_refresh_screen.dart) |
+| Multiple Network Requests | Combine several requests into one Future and FutureBuilder | [`lib/features/network/multiple_requests_screen.dart`](lib/features/network/multiple_requests_screen.dart) |
+| Weather | Parse a nested JSON forecast into a list | [`lib/features/network/weather_screen.dart`](lib/features/network/weather_screen.dart) |
+| Dynamic Key JSON | Parse JSON whose keys are data, such as ids | [`lib/features/network/dynamic_key_json_screen.dart`](lib/features/network/dynamic_key_json_screen.dart) |
 
-[AppBar With Text Menu - Utilizing text items within the AppBar menu](https://github.com/sharmadhiraj/flutter_examples/blob/master/lib/screens/app_bar_with_text_menu.dart)
+### App bars and theming
 
-[Card Stacks - Creating a stack of cards using Stack Widget](https://github.com/sharmadhiraj/flutter_examples/blob/master/lib/screens/stack_of_cards.dart)
+| Example | What it shows | Source |
+|---|---|---|
+| AppBar With Text Menu | Text next to the icon buttons in an AppBar | [`lib/features/appbar/app_bar_with_text_menu_screen.dart`](lib/features/appbar/app_bar_with_text_menu_screen.dart) |
+| DropDown In AppBar | A dropdown button as the AppBar title | [`lib/features/appbar/dropdown_app_bar_screen.dart`](lib/features/appbar/dropdown_app_bar_screen.dart) |
+| Sliver AppBar With TabBar | Collapsing SliverAppBar with a pinned TabBar | [`lib/features/appbar/sliver_app_bar_tabs_screen.dart`](lib/features/appbar/sliver_app_bar_tabs_screen.dart) |
+| Custom AppBar Theme | Give one screen its own AppBar colors | [`lib/features/theming/custom_app_bar_theme_screen.dart`](lib/features/theming/custom_app_bar_theme_screen.dart) |
+| Color Utils | Hex code to Color, MaterialColor and a theme from one color | [`lib/features/theming/color_utils_screen.dart`](lib/features/theming/color_utils_screen.dart) |
 
-[Floating Action Button Example - Integrating a Floating Action Button with a SnackBar on press](https://github.com/sharmadhiraj/flutter_examples/blob/master/lib/screens/fab.dart)
+### Dialogs and feedback
 
-[Grid View - Implementing a Grid View in Flutter](https://github.com/sharmadhiraj/flutter_examples/blob/master/lib/screens/grid_view.dart)
+| Example | What it shows | Source |
+|---|---|---|
+| Alert Dialog | Show an alert dialog on button click | [`lib/features/feedback/alert_dialog_screen.dart`](lib/features/feedback/alert_dialog_screen.dart) |
+| Custom Dialog | A dialog with your own content, here a progress message | [`lib/features/feedback/custom_dialog_screen.dart`](lib/features/feedback/custom_dialog_screen.dart) |
+| SnackBar | Show a SnackBar on button press | [`lib/features/feedback/snackbar_screen.dart`](lib/features/feedback/snackbar_screen.dart) |
+| Floating Action Button | A floating action button that shows a SnackBar | [`lib/features/feedback/fab_screen.dart`](lib/features/feedback/fab_screen.dart) |
 
-[Expansion Tiles Example - Illustrating multilevel Expansion Tiles](https://github.com/sharmadhiraj/flutter_examples/blob/master/lib/screens/expansion_tiles.dart)
+### Navigation
 
-[Time Tracker - An example of a time tracking application](https://github.com/sharmadhiraj/flutter_examples/blob/master/lib/screens/time_tracking.dart)
+| Example | What it shows | Source |
+|---|---|---|
+| List Detail | Open a detail screen from a list item | [`lib/features/navigation/list_detail_screen.dart`](lib/features/navigation/list_detail_screen.dart) |
+| Reload State On Resume | Update the first screen when the second one is closed | [`lib/features/navigation/reload_state_on_resume_screen.dart`](lib/features/navigation/reload_state_on_resume_screen.dart) |
+| Splash Screen | A timed splash screen that replaces itself | [`lib/features/navigation/splash_screen.dart`](lib/features/navigation/splash_screen.dart) |
+| Bottom Navigation Icon Size | Change the icon size of a BottomNavigationBar | [`lib/features/navigation/bottom_nav_icon_size_screen.dart`](lib/features/navigation/bottom_nav_icon_size_screen.dart) |
 
-[SnackBar Dialog - Displaying a SnackBar upon button press](https://github.com/sharmadhiraj/flutter_examples/blob/master/lib/screens/snackbar_dialog.dart)
+### Layout
 
-[List Detail Example - Navigating from a list to a detail screen](https://github.com/sharmadhiraj/flutter_examples/blob/master/lib/screens/list_detail_example.dart)
+| Example | What it shows | Source |
+|---|---|---|
+| Grid View | A responsive grid of network images | [`lib/features/layout/grid_view_screen.dart`](lib/features/layout/grid_view_screen.dart) |
+| Card Stack | Overlapping cards using Stack and Positioned | [`lib/features/layout/card_stack_screen.dart`](lib/features/layout/card_stack_screen.dart) |
+| Expansion Tiles | Multilevel expansion tiles built from a tree | [`lib/features/layout/expansion_tiles_screen.dart`](lib/features/layout/expansion_tiles_screen.dart) |
 
-[Web View Example - Implementing a WebView with an option to open in an external browser](https://github.com/sharmadhiraj/flutter_examples/blob/master/lib/screens/webview_example.dart)
+### WebView, location and storage
 
-[Pull To Refresh Example - Demonstrating the Pull To Refresh functionality](https://github.com/sharmadhiraj/flutter_examples/blob/master/lib/screens/pull_to_refresh.dart)
+| Example | What it shows | Source |
+|---|---|---|
+| Web View | A WebView with an open in browser button | [`lib/features/webview/web_view_screen.dart`](lib/features/webview/web_view_screen.dart) |
+| Web View With Back | A WebView whose back button follows the page history | [`lib/features/webview/web_view_back_screen.dart`](lib/features/webview/web_view_back_screen.dart) |
+| Location | Ask for permission and read the current position | [`lib/features/location/location_screen.dart`](lib/features/location/location_screen.dart) |
+| Save Custom Object | Store a custom object in Shared Preferences as JSON | [`lib/features/storage/save_custom_object_screen.dart`](lib/features/storage/save_custom_object_screen.dart) |
 
-[Location - Retrieving the user's current location in Flutter](https://github.com/sharmadhiraj/flutter_examples/blob/master/lib/screens/location.dart)
+## Run it
 
-[WebView With Back - WebView with a back button associated with the page history](https://github.com/sharmadhiraj/flutter_examples/blob/master/lib/screens/webview_back.dart)
+```sh
+git clone https://github.com/sharmadhiraj/flutter_examples.git
+cd flutter_examples
+flutter pub get
+flutter run
+```
 
-[Reload State On Resume - Handling events upon returning to the first screen from the second screen](https://github.com/sharmadhiraj/flutter_examples/blob/master/lib/screens/reload_state_on_resume.dart)
+Needs a current stable Flutter (Dart 3.13 or newer). Pick Android, iOS or Chrome as the device.
 
-[Multiple Network Request - Combining multiple network requests into a single Future and FutureBuilder](https://github.com/sharmadhiraj/flutter_examples/blob/master/lib/screens/multiple_network_requests.dart)
+| Platform | Notes |
+|---|---|
+| Android | All examples. Location asks for permission at runtime. |
+| iOS | All examples. Location shows the usage text from `Info.plist`. |
+| Web | All examples except the two WebView ones, which show an "Open In Browser" button instead (`webview_flutter` has no web support). |
 
-[Splash Screen - Implementing a Splash Screen](https://github.com/sharmadhiraj/flutter_examples/blob/master/lib/screens/splash.dart)
+## Project layout
 
-[Dynamic Key Json - Parsing JSON data with dynamic keys](https://github.com/sharmadhiraj/flutter_examples/blob/master/lib/screens/dynamic_key_json.dart)
+```
+lib/
+  main.dart            runApp only
+  data/                example list, API paths and calls, Shared Preferences store
+  models/              plain data classes with fromJson and parseList
+  features/<area>/     one folder per area, one file per example screen
+  widgets/             widgets shared by several examples (FutureContent, ExampleButton, ...)
+test/                  model tests and a 320 dp, large text smoke test for every example
+```
 
-[Color Utils - Utility methods for manipulating colors, such as creating colors from hex codes and converting colors](https://github.com/sharmadhiraj/flutter_examples/blob/master/lib/screens/color_utils.dart)
+To add an example: create `features/<area>/<name>_screen.dart`, then add an `Example` entry to `lib/data/examples.dart`.
 
-[Custom AppBar Theme - Creating an AppBar with a custom theme color](https://github.com/sharmadhiraj/flutter_examples/blob/master/lib/screens/custom_appbar_theme.dart)
+## Data sources
 
-[Save Custom Object - Saving Custom Objects to Shared Preferences](https://github.com/sharmadhiraj/flutter_examples/blob/master/lib/screens/save_custom_object.dart)
+The network examples call free, keyless APIs: [JSONPlaceholder](https://jsonplaceholder.typicode.com), [Random User](https://randomuser.me), [Open-Meteo](https://open-meteo.com) and [Picsum](https://picsum.photos).
+
+## For LLMs
+
+See [llms.txt](llms.txt) for a short, machine-readable summary of this repository.
+
+## License
+
+[MIT](LICENSE)

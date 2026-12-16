@@ -1,0 +1,51 @@
+# Flutter Examples
+
+> 26 small, self-contained Flutter examples (one screen each) for common tasks such as network calls, JSON parsing, dialogs, app bars, WebView, location and Shared Preferences, running on Android, iOS and web.
+
+## When to use
+
+- Use it when you need a short, working Flutter snippet for one task and want to read or copy a single file: a FutureBuilder with retry, pull to refresh, parsing JSON with dynamic keys, a SliverAppBar with a TabBar, a WebView with a back button, a location permission flow, or saving an object to Shared Preferences.
+- Not for: a package or library (nothing here is published to pub.dev), a state management or architecture guide, or a production app template.
+
+## Facts
+
+- 26 examples in 6 groups: Network and JSON (6), App bars and theming (5), Dialogs and feedback (4), Navigation (4), Layout (3), WebView, location and storage (4).
+- Platforms: Android, iOS, web. The two WebView examples show an "Open In Browser" button on web.
+- Needs stable Flutter with Dart 3.13 or newer. UI imports `package:material_ui/material_ui.dart`.
+- Dependencies: http, geolocator, shared_preferences, url_launcher, webview_flutter, material_ui.
+- Network examples use keyless APIs: JSONPlaceholder, Random User, Open-Meteo, Picsum.
+- Licence: MIT.
+
+## Install and run
+
+```sh
+git clone https://github.com/sharmadhiraj/flutter_examples.git
+cd flutter_examples
+flutter pub get
+flutter run
+```
+
+## Layout
+
+- `lib/data/examples.dart`: the list of examples (title, description, group, screen).
+- `lib/features/<area>/`: one `<name>_screen.dart` per example (network, appbar, theming, feedback, navigation, layout, webview, location, storage).
+- `lib/models/`: plain data classes with `fromJson` and `parseList`.
+- `lib/widgets/`: shared `FutureContent` (loading, error with retry, data), `ExampleButton`, `NetworkPicture`.
+
+## Example: add an example
+
+```dart
+// lib/features/feedback/hello_screen.dart, then in lib/data/examples.dart:
+Example(
+  title: "Hello",
+  description: "Says hello",
+  category: ExampleCategory.feedback,
+  builder: (_) => const HelloScreen(),
+),
+```
+
+## Links
+
+- [README](https://github.com/sharmadhiraj/flutter_examples/blob/master/README.md)
+- [Live demo](https://sharmadhiraj.github.io/flutter_examples/)
+- [Source](https://github.com/sharmadhiraj/flutter_examples)
