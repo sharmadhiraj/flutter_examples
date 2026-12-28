@@ -118,5 +118,5 @@ See [llms.txt](llms.txt) for a short, machine-readable summary of this repositor
 
 ---
 
-Built by Dhiraj Sharma, a mobile developer who has worked with Flutter since its early days and is now exploring AI for development. Let's connect on
+Built by [Dhiraj Sharma](https://sharmadhiraj.com/), a software engineer building mobile apps, APIs and AI agents. Let's connect on
 [LinkedIn](https://www.linkedin.com/in/dhiraj-sharma-84b7ba138/).
