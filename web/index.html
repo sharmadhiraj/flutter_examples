@@ -41,8 +41,15 @@
     "sameAs": ["https://github.com/sharmadhiraj/flutter_examples"]
   }
   </script>
+  <style>
+    #app { position: fixed; inset: 0 0 2rem; }
+    .built-by { position: fixed; inset: auto 0 0; box-sizing: border-box; height: 2rem; border-top: 1px solid rgb(128 128 128 / 0.3); color-scheme: light dark; background: Canvas; color: CanvasText; font: 0.8125rem/2rem system-ui, sans-serif; text-align: center; }
+    .built-by a { color: inherit; font-weight: 600; }
+  </style>
 </head>
 <body>
+  <div id="app"></div>
+  <footer class="built-by">Built by <a href="https://sharmadhiraj.com/" target="_blank" rel="noopener">Dhiraj Sharma</a></footer>
   <script src="flutter_bootstrap.js" async></script>
 </body>
 </html>
